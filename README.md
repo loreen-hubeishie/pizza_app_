@@ -8,7 +8,10 @@ Student 1 ID: 212205090
 Student 2 Full Name: Keren Gliner
 Student 2 ID: 318738846
 
-Repository link: git@github.com:loreen-hubeishie/pizza_app.git
+Repository link: 
+https://github.com/loreen-hubeishie/pizza_app_.git
+
+git@github.com:loreen-hubeishie/pizza_app_.git
 
 ## Project Description
 
